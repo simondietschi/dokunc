@@ -290,7 +290,7 @@ services:
   # Seiteninhalt, auch Adressen im Docker-Netz oder im LAN. Das exportierte
   # HTML sperrt dasselbe zusätzlich mit einer eigenen CSP (lib/csp.ts).
   gotenberg:
-    image: gotenberg/gotenberg:8
+    image: gotenberg/gotenberg:9
     restart: unless-stopped
     command:
       - gotenberg
